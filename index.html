@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Optic Ammar — Opticien à Casablanca | Lunettes, Lentilles &amp; Examen de vue</title>
+  <meta name="description" content="Optic Ammar : opticien à Casablanca. Montures tendance, verres de haute précision, lentilles, réparations et examen de vue. Appelez le 0773397193 ou écrivez sur WhatsApp.">
+  <meta name="theme-color" content="#0E7C86">
+  <link rel="icon" href="assets/images/glasses.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Optic Ammar — Opticien à Casablanca | Lunettes, Lentilles &amp; Examen de vue">
+  <meta property="og:description" content="Optic Ammar : opticien à Casablanca. Montures tendance, verres de haute précision, lentilles, réparations et examen de vue. Appelez le 0773397193 ou écrivez sur WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero.svg">
+  <!-- Tailwind via CDN (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    // Tailwind config (optional)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: "#0E7C86",
+            cta: "#F59E0B",
+          }
+        }
+      }
+    }
+  </script>
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Optician", "name": "Optic Ammar", "image": "assets/images/hero.svg", "address": {"@type": "PostalAddress", "addressLocality": "Casablanca", "addressCountry": "MA"}, "telephone": "+212773397193", "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "10:00", "closes": "13:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "15:00", "closes": "21:00"}], "url": "https://example.com", "sameAs": []}
+  </script>
+</head>
+<body class="bg-white text-slate-900">
+  <!-- Promo Banner -->
+  <div id="promo-banner" class="hidden bg-amber-100 text-amber-900 text-center py-2 px-4">
+    <span>Promo en cours</span>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/images/glasses.svg" alt="Logo Optic Ammar" class="w-8 h-8">
+        <span class="font-bold text-lg">Optic Ammar</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#services" class="hover:text-brand">Services</a>
+        <a href="#collections" class="hover:text-brand">Collections</a>
+        <a href="#avis" class="hover:text-brand">Avis</a>
+        <a href="#rdv" class="hover:text-brand">Rendez-vous</a>
+        <a href="#contact" class="hover:text-brand">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a data-action="call" class="hidden sm:inline-flex items-center px-4 py-2 rounded-full bg-brand text-white hover:opacity-90">Appeler</a>
+        <a data-action="whatsapp" class="inline-flex items-center px-4 py-2 rounded-full bg-cta text-white hover:opacity-90">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-grad">
+    <div class="max-w-6xl mx-auto px-4 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="mb-4">
+          <span id="open-status" class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium">Statut…</span>
+        </div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Voir mieux, vivre mieux.</h1>
+        <p class="mt-4 text-lg text-slate-600">Montures tendance, verres de haute précision et examens de vue — au cœur de Casablanca.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#rdv" class="px-5 py-3 rounded-full bg-brand text-white hover:opacity-90">Prendre rendez-vous</a>
+          <a data-action="whatsapp" class="px-5 py-3 rounded-full border border-slate-300 hover:bg-slate-50">Écrire sur WhatsApp</a>
+          <a data-action="directions" class="px-5 py-3 rounded-full border border-slate-300 hover:bg-slate-50">Itinéraire</a>
+        </div>
+        <div class="mt-6 text-sm text-slate-600">
+          Aujourd’hui : <span id="today-hours">—</span> • Adresse : JG49+WWR, Casablanca • Tél : <a data-action="call" class="text-brand underline">0773397193</a>
+        </div>
+      </div>
+      <div class="relative">
+        <img src="assets/images/hero.svg" alt="Optic Ammar — lunettes et examen de vue" class="w-full rounded-2xl shadow-xl">
+        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow card hidden md:block">
+          <div class="text-sm text-slate-500">Témoignage</div>
+          <div class="mt-1 font-semibold">“Service rapide et montures top !”</div>
+          <div class="text-amber-500" aria-label="Note 5 sur 5">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-8">Nos services</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 bg-white card">
+          <div class="text-brand font-semibold">Examen de vue</div>
+          <p class="mt-2 text-slate-600">Test complet de votre vision avec conseils personnalisés. Sur rendez-vous ou passage en boutique.</p>
+        </div>
+        <div class="p-6 bg-white card">
+          <div class="text-brand font-semibold">Montures & verres</div>
+          <p class="mt-2 text-slate-600">Anti‑lumière bleue, amincis, progressifs — choix pour tous les styles et budgets.</p>
+        </div>
+        <div class="p-6 bg-white card">
+          <div class="text-brand font-semibold">Lentilles de contact</div>
+          <p class="mt-2 text-slate-600">Adaptation, essai et suivi pour un confort au quotidien.</p>
+        </div>
+        <div class="p-6 bg-white card">
+          <div class="text-brand font-semibold">Réparations & ajustages</div>
+          <p class="mt-2 text-slate-600">Petites réparations, ajustage et entretien de vos lunettes.</p>
+        </div>
+        <div class="p-6 bg-white card">
+          <div class="text-brand font-semibold">Conseil style & morphologie</div>
+          <p class="mt-2 text-slate-600">Trouvons ensemble la monture qui met en valeur votre visage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section id="collections" class="py-16 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between mb-8">
+        <h2 class="text-3xl font-bold">Collections</h2>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-sm bg-amber-100 text-amber-900">Promo du mois : -20% anti‑reflets</span>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="bg-white p-4 card">
+          <img src="assets/images/glasses.svg" alt="Monture métal — Placeholder" class="rounded-xl w-full lightbox" data-lightbox>
+          <figcaption class="mt-3 flex items-center justify-between">
+            <span>Monture métal</span><span class="text-sm text-slate-500">Nouveauté</span>
+          </figcaption>
+        </figure>
+        <figure class="bg-white p-4 card">
+          <img src="assets/images/glasses.svg" alt="Monture acétate — Placeholder" class="rounded-xl w-full lightbox" data-lightbox>
+          <figcaption class="mt-3 flex items-center justify-between">
+            <span>Monture acétate</span><span class="text-sm text-slate-500">Best‑seller</span>
+          </figcaption>
+        </figure>
+        <figure class="bg-white p-4 card">
+          <img src="assets/images/glasses.svg" alt="Lunettes solaires — Placeholder" class="rounded-xl w-full lightbox" data-lightbox>
+          <figcaption class="mt-3 flex items-center justify-between">
+            <span>Lunettes solaires</span><span class="text-sm text-slate-500">Classique</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pourquoi nous choisir -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <img src="assets/images/store.svg" alt="Boutique Optic Ammar — Placeholder" class="rounded-2xl shadow-xl">
+      <div>
+        <h2 class="text-3xl font-bold">Pourquoi nous choisir ?</h2>
+        <ul class="mt-4 space-y-3 text-slate-700">
+          <li>✅ Expertise & examen de vue précis</li>
+          <li>✅ Verres de qualité avec traitements avancés</li>
+          <li>✅ Prix transparents, devis immédiat</li>
+          <li>✅ Service après‑vente & ajustage offert</li>
+        </ul>
+        <div class="mt-6">
+          <a href="#rdv" class="px-5 py-3 rounded-full bg-brand text-white hover:opacity-90">Prendre rendez‑vous</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Avis -->
+  <section id="avis" class="py-16 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-8">Avis de nos clients</h2>
+      <div class="carousel card bg-white">
+        <div class="carousel-track">
+          <div class="carousel-item">
+            <div class="p-6">
+              <div class="text-amber-500" aria-label="Note 5 sur 5">★★★★★</div>
+              <p class="mt-2 text-slate-700">“Service rapide et montures top !” — Nadia</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="p-6">
+              <div class="text-amber-500" aria-label="Note 5 sur 5">★★★★★</div>
+              <p class="mt-2 text-slate-700">“Très bons conseils, je recommande.” — Yassine</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="p-6">
+              <div class="text-amber-500" aria-label="Note 5 sur 5">★★★★★</div>
+              <p class="mt-2 text-slate-700">“Réglage et SAV impeccables.” — Salma</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rendez-vous -->
+  <section id="rdv" class="py-16">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Prendre rendez‑vous</h2>
+        <p class="text-slate-600">Remplissez ce formulaire, nous vous recontactons rapidement. Vous pouvez aussi nous écrire directement sur WhatsApp.</p>
+        <form id="rdv-form" class="mt-6 space-y-4 bg-white p-6 card">
+          <div>
+            <label for="name" class="block text-sm font-medium">Nom</label>
+            <input id="name" required class="mt-1 w-full border rounded-xl px-3 py-2" placeholder="Votre nom">
+          </div>
+          <div>
+            <label for="phone" class="block text-sm font-medium">Téléphone</label>
+            <input id="phone" type="tel" required class="mt-1 w-full border rounded-xl px-3 py-2" placeholder="06…">
+          </div>
+          <div>
+            <label for="time" class="block text-sm font-medium">Créneau souhaité</label>
+            <input id="time" class="mt-1 w-full border rounded-xl px-3 py-2" placeholder="Ex : mardi 16h">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium">Message</label>
+            <textarea id="message" rows="3" class="mt-1 w-full border rounded-xl px-3 py-2" placeholder="Votre besoin (lunettes, lentilles, réparation…)"></textarea>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button type="submit" class="px-5 py-3 rounded-full bg-cta text-white hover:opacity-90">Envoyer par WhatsApp</button>
+            <a data-action="whatsapp" class="px-5 py-3 rounded-full border border-slate-300 hover:bg-slate-50">Ouvrir WhatsApp</a>
+          </div>
+          <p class="text-xs text-slate-500">En soumettant, vous acceptez d’être contacté au numéro fourni.</p>
+        </form>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Horaires & Contact</h3>
+        <table class="text-sm" id="hours-table"></table>
+        <div class="mt-6 space-y-2 text-slate-700">
+          <div><strong>Adresse :</strong> JG49+WWR, Casablanca</div>
+          <div><strong>Téléphone :</strong> <a data-action="call" class="text-brand underline">0773397193</a></div>
+          <div class="flex gap-3 mt-3">
+            <a data-action="directions" class="px-4 py-2 rounded-full bg-brand text-white hover:opacity-90">Itinéraire</a>
+            <a data-action="whatsapp" class="px-4 py-2 rounded-full border border-slate-300 hover:bg-slate-50">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Accès -->
+  <section id="contact" class="py-16 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Nous trouver</h2>
+        <div class="aspect-video w-full bg-white card overflow-hidden">
+          <iframe id="gmap" class="w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Maps - Optic Ammar"></iframe>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold mb-4">Besoin d’un conseil ?</h3>
+        <p class="text-slate-600">Passez directement en boutique ou appelez‑nous : <a data-action="call" class="text-brand underline">0773397193</a>. Nous sommes là pour vous aider à choisir la monture idéale.</p>
+        <div class="mt-4 flex gap-3">
+          <a data-action="call" class="px-5 py-3 rounded-full bg-brand text-white hover:opacity-90">Appeler maintenant</a>
+          <a data-action="whatsapp" class="px-5 py-3 rounded-full border border-slate-300 hover:bg-slate-50">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+      <div>
+        <div class="font-bold text-lg">Optic Ammar</div>
+        <div class="text-sm text-slate-600 mt-2">Opticien à Casablanca — lunettes, lentilles, réparations et examen de vue.</div>
+      </div>
+      <div>
+        <div class="font-semibold">Liens</div>
+        <ul class="mt-2 space-y-2 text-sm">
+          <li><a href="#services" class="hover:text-brand">Services</a></li>
+          <li><a href="#collections" class="hover:text-brand">Collections</a></li>
+          <li><a href="#rdv" class="hover:text-brand">Rendez‑vous</a></li>
+          <li><a href="#contact" class="hover:text-brand">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold">Informations</div>
+        <ul class="mt-2 space-y-2 text-sm">
+          <li>Adresse : JG49+WWR, Casablanca</li>
+          <li>Tél : <a data-action="call" class="text-brand underline">0773397193</a></li>
+          <li>WhatsApp : <a data-action="whatsapp" class="text-brand underline">+212 773 39 71 93</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold">Mentions</div>
+        <ul class="mt-2 space-y-2 text-sm">
+          <li><a href="mentions-legales.html" class="hover:text-brand">Mentions légales</a></li>
+          <li><a href="confidentialite.html" class="hover:text-brand">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-10 text-center text-xs text-slate-500">
+      © <span id="year">2025</span> Optic Ammar. Tous droits réservés.
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bar -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white py-2 px-3 sticky-cta border-t flex justify-around items-center">
+    <a data-action="call" class="px-3 py-2 rounded-full bg-brand text-white text-sm">Appeler</a>
+    <a href="#rdv" class="px-3 py-2 rounded-full border border-slate-300 text-sm">RDV</a>
+    <a data-action="whatsapp" class="px-3 py-2 rounded-full bg-cta text-white text-sm">WhatsApp</a>
+    <a data-action="directions" class="px-3 py-2 rounded-full border border-slate-300 text-sm">Itinéraire</a>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

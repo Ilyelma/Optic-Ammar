@@ -1,0 +1,22 @@
+/* Styles additionnels (en plus de Tailwind via CDN) */
+:root{
+  --brand:#0E7C86;
+  --cta:#F59E0B;
+  --text:#111827;
+  --muted:#6B7280;
+  --bg:#F3F4F6;
+}
+html{scroll-behavior:smooth}
+.badge-open{background:#DEF7EC;color:#03543F}
+.badge-closed{background:#FDE8E8;color:#9B1C1C}
+.sticky-cta{box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.card{border-radius:1rem;box-shadow:0 10px 25px rgba(0,0,0,.06)}
+.hero-grad{background:linear-gradient(135deg,#ECFEFF 0%,#F8FAFC 100%)}
+/* Simple carousel */
+.carousel{overflow:hidden;position:relative}
+.carousel-track{display:flex;transition:transform .5s ease}
+.carousel-item{min-width:100%;padding:1rem}
+/* Focus styles */
+a,button,input,select,textarea{outline-color: var(--brand)}
+/* Lightbox basic */
+.lightbox img{cursor:zoom-in}

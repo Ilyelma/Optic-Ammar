@@ -1,0 +1,15 @@
+{
+  "name": "Optic Ammar",
+  "short_name": "Optic Ammar",
+  "start_url": "/optic-ammar/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0E7C86",
+  "icons": [
+    {
+      "src": "assets/images/glasses.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
